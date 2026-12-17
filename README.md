@@ -15,6 +15,7 @@ Depois feche e abra o Claude Code. Para conferir, rode `/manada:eu`.
 
 - **Memória da empresa.** Antes de cada pedido, o Claude busca na memória da UnniSend o que tem a ver com ele (da sua área e da geral). No fim de cada resposta, a troca vai para a memória da sua área. Quem decide o que você lê e onde grava é o porteiro do Manada, pela sua área no Notion. Texto com e-mail, telefone, CPF, chave ou senha não é gravado.
 - **Agentes da UnniSend:** michael (porta de entrada), buchecha (projetos), dwight (regras e processos), jim (comercial e comunicação), ryan (marketing), phyllis (eventos), angela e holly (só gestão; recusam as outras áreas). Use pedindo "use o agente michael para..." ou abra a sessão com `claude --agent manada:michael`.
+- **Skills da sua área.** Ao abrir o Claude Code, as skills aprovadas para a sua área (e as de todos) chegam sozinhas em `~/.claude/skills/`. Skill sua com o mesmo nome nunca é trocada. Fecha e abre o Claude Code para pegar uma nova.
 - **Comandos:**
   - `/manada:eu` quem você é para a memória: nome, área, o que lê e onde grava.
   - `/manada:teto` quanto falta do seu teto de IA hoje e na semana, e da conta Claude da empresa. Não gasta cota.

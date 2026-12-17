@@ -1,5 +1,5 @@
 {
-  "description": "Memória da empresa: busca antes de cada pedido e grava a troca no fim (porteiro do Manada).",
+  "description": "Memória da empresa: busca antes de cada pedido e grava a troca no fim; skills da área ao abrir (porteiro do Manada).",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -23,6 +23,20 @@
             "command": "node",
             "args": [
               "${CLAUDE_PLUGIN_ROOT}/scripts/gravar-depois.mjs"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/skills-da-area.mjs"
             ],
             "timeout": 10
           }
